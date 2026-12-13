@@ -1,4 +1,5 @@
-export interface PagedResult<T> {
-    data: T[];
-    totalRecords: number;
+export interface PagedResult<T>
+{
+    data:T[];
+    totalRecords:number;
 }
