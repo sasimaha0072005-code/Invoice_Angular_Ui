@@ -3,8 +3,7 @@ table {
     border-collapse: collapse;
 }
 
-th,
-td {
+th, td {
     border: 1px solid #ccc;
     padding: 8px;
     text-align: left;
@@ -27,4 +26,8 @@ tr:hover {
     word-break: break-word;
     max-width: 175px;
     line-height: 1.2;
+}
+.delete-btn {
+  background-color: #f44336 !important;
+  color: white !important;
 }
